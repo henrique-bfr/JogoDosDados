@@ -1,0 +1,15 @@
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\bin\Debug\net10.0\JogoDosDados.ConsoleApp.exe
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\bin\Debug\net10.0\JogoDosDados.ConsoleApp.deps.json
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\bin\Debug\net10.0\JogoDosDados.ConsoleApp.runtimeconfig.json
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\bin\Debug\net10.0\JogoDosDados.ConsoleApp.dll
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\bin\Debug\net10.0\JogoDosDados.ConsoleApp.pdb
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\obj\Debug\net10.0\JogoDosDados.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\obj\Debug\net10.0\JogoDosDados.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\obj\Debug\net10.0\JogoDosDados.ConsoleApp.AssemblyInfo.cs
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\obj\Debug\net10.0\JogoDosDados.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\obj\Debug\net10.0\JogoDosDados.ConsoleApp.sourcelink.json
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\obj\Debug\net10.0\JogoDosDados.ConsoleApp.dll
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\obj\Debug\net10.0\refint\JogoDosDados.ConsoleApp.dll
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\obj\Debug\net10.0\JogoDosDados.ConsoleApp.pdb
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\obj\Debug\net10.0\JogoDosDados.ConsoleApp.genruntimeconfig.cache
+C:\Users\Henrique\Desktop\ACADEMIA DO PROGRAMADOR\C#\JogoDosDados\JogoDosDados.ConsoleApp\obj\Debug\net10.0\ref\JogoDosDados.ConsoleApp.dll
