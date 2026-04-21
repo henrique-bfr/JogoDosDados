@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JogoDosDados.ConsoleApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f77eec678edc5ae08360b0d032b0dd8f7c361df3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+548e544044bcea376fabfaca4dd90f758c27c034")]
 [assembly: System.Reflection.AssemblyProductAttribute("JogoDosDados.ConsoleApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JogoDosDados.ConsoleApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
